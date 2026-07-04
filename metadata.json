@@ -1,0 +1,6 @@
+{
+  "name": "Barber King",
+  "description": "A premium online appointment booking and schedule management application for Barber King London.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
